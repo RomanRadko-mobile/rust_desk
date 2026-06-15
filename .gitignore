@@ -53,6 +53,7 @@ lib/generated_bridge.dart
 examples/**/target/
 # ===
 vcpkg_installed
+/installed
 flutter/lib/generated_plugin_registrant.dart
 libsciter.dylib
 flutter/web/
